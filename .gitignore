@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+!.env.example
+*.pyo
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.npm
+*.tsbuildinfo
+next-env.d.ts
+
+# Docker
+.docker/
+
+# IDEs
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Repos cloned for analysis
+repos/
+/tmp/codelens-repos/
+
+# Model weights (large files — use HF Hub or DVC)
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# MinIO local data (use Docker volume)
+minio-data/
+
+# Neo4j local data
+neo4j-data/
+
+# Qdrant local data
+qdrant-data/
+.github/workflows
